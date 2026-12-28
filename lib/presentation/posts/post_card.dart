@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
-
-import '../../domain/entities/post.dart';
+import 'package:flutter_hook_demo/domain/entities/post.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PostCard extends StatelessWidget {
+  const PostCard({required this.post, super.key});
+
   final Post post;
-  const PostCard({super.key, required this.post});
 
   @override
   Widget build(BuildContext context) {

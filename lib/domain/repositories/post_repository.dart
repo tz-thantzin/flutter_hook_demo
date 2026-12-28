@@ -1,5 +1,5 @@
-import '../entities/post.dart';
+import 'package:flutter_hook_demo/domain/entities/post.dart';
 
-abstract class PostRepository {
+abstract interface class PostRepository {
   Future<List<Post>> fetchPosts();
 }
