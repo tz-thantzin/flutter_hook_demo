@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Flutter only adds this to debug and profile builds. Release builds need it too. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="flutter_hook_demo"
         android:name="${applicationName}"
